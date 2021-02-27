@@ -6,7 +6,7 @@ This is an alternative of [Ender Pearl – Official Minecraft Wiki](https://mine
 - use by pressing *Q*
 - can be randomly lost
 
-## ![Just a yellow book](https://raw.githubusercontent.com/jaandrle/minetest_teleport_book/main/textures/teleport_paper.png) Teleport book
+## ![Just a yellow book](https://raw.githubusercontent.com/jaandrle/minetest_teleport_book/main/textures/teleport_book.png) Teleport book
 There several situations:
 1. When you use the book first time, the current coordinates are wrote down inside the book. Since now, this will be the target destination of the book. The coordinates appear in item description.
 1. You can use the book for teleporting now. But keep in mind, there is a limited number of usages (for now randomly generate in first step, in future maybe related to distance?)!
